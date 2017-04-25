@@ -1,1 +1,3 @@
 Welcome to the ADAUTO_QUESTAO8 wiki!
+
+MD5: 40563385d8a6c1270161ad5f5a33e4f4
